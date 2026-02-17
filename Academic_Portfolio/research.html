@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayushman Sarkar | Research</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    
+    <style>
+        /* --- GLOBAL RESET & BASE STYLES --- */
+        :root {
+            --text-main: #333333;
+            --text-heading: #111827;
+            --text-muted: #6b7280;
+            --accent-blue: #0056b3;
+            --border-color: #e5e7eb;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            text-decoration: none;
+            border: none;
+            outline: none;
+            scroll-behavior: smooth;
+        }
+
+        html { font-size: 62.5%; }
+
+        body {
+            width: 100%;
+            overflow-x: hidden;
+            background-color: #ffffff;
+            color: var(--text-main);
+            font-family: 'Inter', sans-serif; 
+            line-height: 1.8;
+        }
+
+        #wrapper {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        /* --- HEADER & NAVIGATION --- */
+        nav { 
+            display: flex; 
+            justify-content: center; 
+            gap: 25px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid var(--border-color);
+            margin-bottom: 50px;
+            flex-wrap: wrap;
+        }
+
+        nav a { 
+            font-size: 1.4rem; 
+            color: var(--text-muted); 
+            font-weight: 600; 
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: 0.3s ease; 
+        }
+
+        nav a:hover, nav a.active { 
+            color: var(--accent-blue); 
+        }
+
+        /* --- PROFILE HEADER BLOCK --- */
+        .header-block {
+            display: flex;
+            align-items: flex-start;
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+
+        .profile-img {
+            width: 180px; 
+            height: 190px;
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid var(--border-color);
+            padding: 4px;
+            flex-shrink: 0;
+        }
+        .profile-img img { width: 100%; height: 100%; object-fit: cover; border-radius: 4px;}
+
+        .header-info h1 { 
+            font-family: 'Playfair Display', serif;
+            font-size: 4rem; 
+            font-weight: 700; 
+            color: var(--text-heading);
+            margin-bottom: 5px;
+            line-height: 1.1;
+        }
+        
+        .header-info p { 
+            font-size: 1.5rem; 
+            color: var(--text-main); 
+            margin-bottom: 5px;
+        }
+
+        .contact-links {
+            margin-top: 15px;
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .contact-links a {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 1.3rem;
+            font-weight: 500;
+            color: var(--accent-blue);
+            background: #f9fafb;
+            border: 1px solid var(--border-color);
+            padding: 6px 12px;
+            border-radius: 4px;
+            transition: 0.2s;
+        }
+
+        .contact-links a:hover {
+            background: #f3f4f6;
+            text-decoration: none;
+        }
+
+        /* --- SECTIONS GLOBAL --- */
+        h2 { 
+            font-family: 'Playfair Display', serif;
+            font-size: 2.8rem; 
+            margin-top: 60px;
+            margin-bottom: 25px; 
+            color: var(--text-heading);
+            border-bottom: 2px solid var(--text-heading);
+            padding-bottom: 5px;
+        }
+
+        h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem; 
+            color: var(--text-heading);
+            margin-top: 40px;
+            margin-bottom: 15px;
+        }
+
+        p {
+            font-size: 1.5rem;
+            text-align: justify;
+            margin-bottom: 20px;
+            color: #374151;
+        }
+
+        strong {
+            color: var(--text-heading);
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+        }
+
+        /* --- TEXT-HEAVY COMPONENT STYLING --- */
+        .abstract-box {
+            background-color: #f9fafb;
+            border-left: 4px solid var(--accent-blue);
+            padding: 25px 30px;
+            margin-bottom: 40px;
+            font-size: 1.6rem;
+            color: #374151;
+            font-style: italic;
+            border-radius: 0 4px 4px 0;
+        }
+
+        .abstract-box p {
+            margin: 0;
+            text-align: left;
+        }
+
+        /* --- FOOTER --- */
+        footer { 
+            margin-top: 60px; 
+            border-top: 1px solid var(--border-color); 
+            padding-top: 20px; 
+            text-align: center; 
+        }
+        
+        footer p {
+            font-size: 1.3rem; 
+            color: var(--text-muted); 
+            text-align: center;
+            margin: 0;
+        }
+
+        /* Responsive Adjustments */
+        @media (max-width: 768px) {
+            .header-block { flex-direction: column; align-items: center; text-align: center; }
+            .header-info p { text-align: center; }
+            .contact-links { justify-content: center; }
+        }
+    </style>
+</head>
+<body>
+    <div id="wrapper">
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="research.html" class="active">Research</a>
+            <a href="publications.html">Publications</a>
+            <a href="projects.html">Projects</a>
+            <a href="experience.html">Experience</a>
+            <a href="awards.html">Awards & Honors</a>
+        </nav>
+
+       
+
+        <h2>Research Overview</h2>
+        
+        <div class="abstract-box">
+            <p>"My primary research investigates the intersection of computer vision and generative artificial intelligence, with a concentrated focus on representation learning and diffusion-based visual storytelling. I am driven by the fundamental challenge of building multimodal systems that can reason, generalize, and maintain structural consistency across generated sequences."</p>
+        </div>
+
+        <h3>The Journey: From Curiosity to Collaboration</h3>
+        <p>As an undergraduate B.Tech Computer Science student, my journey into academic research began not as a formal requirement, but purely out of deep curiosity and a passion for building things for fun. What started as late-night experiments with neural networks, tinkering with open-source repositories, and pushing the limits of GPU constraints soon evolved into a serious academic pursuit. By constantly questioning why certain models failed in specific scenarios, I transitioned from simply consuming AI technologies to actively trying to improve their underlying architectures.</p>
+        
+        <p>This organic drive to solve complex problems opened incredible, unexpected doors for me. It gave me the unique opportunity to bridge geographical boundaries and collaborate directly with distinguished professors and researchers outside of India. Through rigorous digital collaboration, late-night brainstorming sessions, and countless iterations of mathematical proofs and code, I was able to transition my independent explorations into formal, co-authored academic papers.</p>
+
+        <h3>Core Focus: AIML, Computer Vision, and T2I Systems</h3>
+        <p>My core research lies at the dynamic intersection of Artificial Intelligence and Machine Learning (AIML), with a highly concentrated focus on Computer Vision (CV) and Generative AI. I am particularly fascinated by Text-to-Image (T2I) generation systems. While modern T2I models can generate stunning single-frame visuals, they inherently lack an understanding of temporal logic and state-awareness. My research specifically targets this flaw.</p>
+
+        <p>My recent work has centered heavily on overcoming the limitations of standard diffusion models—specifically addressing the lack of character, region, and environmental consistency during multi-image generation tasks (visual storytelling). When generating a sequential story, standard models often suffer from "concept bleeding," where the attributes of a character incorrectly merge with the background, or the character's identity morphs entirely between frame one and frame two.</p>
+
+        <h3>Methodologies & Technical Deep Dive</h3>
+        <p>To solve these generative inconsistencies, my research tackles the problem at the latent level. In our preprints, we introduce methodologies that enforce strict state controls within the generative framework. For example, our work on <strong>ReDiStory</strong> (Region-Disentangled Diffusion) explores how to actively isolate character attributes from background features within the diffusion latent space, significantly reducing cross-contamination.</p>
+        
+        <p>Similarly, in <strong>DeCorStory</strong>, we address the issue of prompt entanglement at the embedding level. By applying mathematical techniques such as Gram-Schmidt orthogonalization to decorrelate text embeddings prior to the cross-attention layers, we ensure that distinct narrative subjects are rendered with high fidelity and independence. Furthermore, the <strong>StoryState</strong> framework acts as an overarching agent-based control, strictly managing latent states to allow for highly consistent and even post-generation editable visual narratives.</p>
+
+        <p>Ultimately, my goal as a young researcher is to continue pushing the boundaries of what is possible in multimodal learning and visual reasoning, translating abstract academic theory into robust, scalable implementations that have real-world utility.</p>
+
+        <footer>
+            <p>&copy; 2026 Ayushman Sarkar. All rights reserved.</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

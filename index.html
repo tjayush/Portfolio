@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayushman Sarkar</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">&lt;Ayushman Sarkar/&gt;</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#publications">Research</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="home" id="home">
+        <div class="home-content">
+            <div class="profile-img">
+                <img src="image.png" alt="Ayushman Sarkar">
+            </div>
+
+            <h1>Hi, It's <span>Ayushman Sarkar</span></h1>
+            <h3 class="typing-text">I am an <span></span></h3>
+            <p>B.Tech Computer Science student specializing in AI/ML, Computer Vision, Diffusion, and Text-to-Image systems. Author of multiple arXiv papers on visual reasoning and diffusion-based story generation.</p>
+            
+            <div class="social-icons">
+                <a href="https://www.linkedin.com/in/ayushman-sarkar" target="_blank" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://github.com/tjayush" target="_blank" title="Github"><i class="fa-brands fa-github"></i></a>
+                <a href="https://scholar.google.com/citations?user=JM8HxSAAAAAJ&hl=en" target="_blank" title="Google Scholar"><i class="fa-solid fa-graduation-cap"></i></a>
+            </div>
+            
+            <div class="btn-group">
+                <a href="#contact" class="btn">Let's Talk</a>
+                <a href="Ayushman_Resume__.pdf" target="_blank" class="btn cv-btn"><i class="fa-solid fa-download"></i> View CV</a>
+            </div>
+        </div>
+
+        <div class="terminal-wrapper">
+            <div class="terminal-window">
+                <div class="terminal-header">
+                    <span class="btn-dot close"></span>
+                    <span class="btn-dot minimize"></span>
+                    <span class="btn-dot expand"></span>
+                    <span class="title">ayushman@ai-research:~</span>
+                </div>
+                <div class="terminal-body">
+                    <p><span class="prompt">ayushman@ai-research:~$</span> ./system_status.sh</p>
+                    <p class="output">> Booting AI Core...</p>
+                    <p class="output">> Focus: Text-to-Image, Generative AI, Multimodal Learning, Vision-Language Models.</p>
+                    <p class="output">> Goal: Seeking opportunities in AI/ML research and generative AI roles.</p>
+                    <p><span class="prompt">ayushman@ai-research:~$</span> <span id="typewriter"></span><span class="cursor">_</span></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="education" id="education">
+        <h2>Education</h2>
+        <div class="card-list">
+            <div class="glass-card">
+                <h3>B.Tech — Computer Science Engineering</h3>
+                <p class="highlight">Birbhum Institute of Engineering and Technology</p>
+                <p class="duration">2023 - 2027</p>
+            </div>
+            <div class="glass-card">
+                <h3>Higher Secondary Education — Science (Grade: A)</h3>
+                <p class="highlight">Birbhum Zilla School</p>
+                <p class="duration">Jan 2011 - Jun 2023</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="experience" id="experience">
+        <h2>Work Experience</h2>
+        <div class="card-list">
+            <div class="glass-card full-width">
+                <h3>AI & ML Intern</h3>
+                <p class="highlight">LearnFlu</p>
+                <p class="duration">March 2025 - June 2025</p>
+                <ul class="details">
+                    <li>Built RealWaste, a deep learning waste classification system (9 classes) using PyTorch transfer learning.</li>
+                    <li>Designed preprocessing and augmentation pipelines for computer vision datasets.</li>
+                    <li>Applied ResNet18 feature extraction achieving Accuracy 74.27%, Precision 74.73%, Recall 74.27%, F1-score 73.78%.</li>
+                    <li>Analyzed confusion matrix (Food Organics: 93.65%, Vegetation: 86.36%) and proposed targeted augmentation.</li>
+                    <li>Worked across end-to-end ML workflow from EDA to evaluation and deployment planning.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="projects" id="projects">
+        <h2>Technical Projects</h2>
+        <div class="card-list">
+            <div class="glass-card project">
+                <h3>RealWaste Classification</h3>
+                <p class="tech-stack">PyTorch | Deep Learning | Transfer Learning</p>
+                <ul class="details" style="text-align: left; margin-bottom: 20px;">
+                    <li>Multi-class image classification focusing on sustainability-driven smart waste sorting.</li>
+                    <li>Built full training and evaluation pipeline with augmentation and normalization.</li>
+                </ul>
+                <a href="https://github.com/tjayush" target="_blank" class="btn">View Source</a>
+            </div>
+            <div class="glass-card project">
+                <h3>Diffusion Story Generation</h3>
+                <p class="tech-stack">ReDiStory | StoryState | DeCorStory</p>
+                <ul class="details" style="text-align: left; margin-bottom: 20px;">
+                    <li>Research on consistent multi-image story generation using diffusion models.</li>
+                    <li>Developed region-disentangled and embedding-decorrelation methods for cross-image consistency.</li>
+                </ul>
+                <a href="https://arxiv.org/abs/2602.01305" target="_blank" class="btn">View Research</a>
+            </div>
+            <div class="glass-card project">
+                <h3>MindSpace</h3>
+                <p class="tech-stack">Rule-Based AI | Mental Health Monitoring</p>
+                <ul class="details" style="text-align: left; margin-bottom: 20px;">
+                    <li>Engineered PHQ-9 and GAD-7 based assessment logic.</li>
+                    <li>Implemented rule-based emotional distress detection systems.</li>
+                    <li>Developed a chatbot-assisted support recommendation engine.</li>
+                </ul>
+                <a href="https://github.com/tjayush" target="_blank" class="btn">View Source</a>
+            </div>
+            <div class="glass-card project">
+                <h3>CleanMyArea</h3>
+                <p class="tech-stack">AI Waste Recognition Platform</p>
+                <ul class="details" style="text-align: left; margin-bottom: 20px;">
+                    <li>Built an AI-powered waste recognition and sorting framework.</li>
+                    <li>Integrated a robust civic complaint and feedback system.</li>
+                    <li>Designed an NGO and industry partnership deployment model.</li>
+                </ul>
+                <a href="https://github.com/tjayush" target="_blank" class="btn">View Source</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="publications" id="publications">
+        <h2>Publications & Preprints</h2>
+        <div class="card-list">
+            <div class="glass-card full-width flex-pub">
+                <div class="pub-info">
+                    <h3>Reasoning in Computer Vision: Taxonomy, Models, Tasks, and Methodologies</h3>
+                    <p class="highlight">A. Sarkar, M.Y.I. Idris, Z. Yu</p>
+                    <p class="duration">Under review at Springer Nature Artificial Intelligence Review</p>
+                </div>
+                <a href="https://arxiv.org/abs/2508.10523" target="_blank" class="btn pub-btn">arXiv:2508.10523 <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+            <div class="glass-card full-width flex-pub">
+                <div class="pub-info">
+                    <h3>StoryState: Agent-Based State Control for Consistent and Editable Storybooks</h3>
+                    <p class="highlight">A. Sarkar, Z. Yu, W. Tang, C. Chen, K. Cui, M.Y.I. Idris</p>
+                </div>
+                <a href="https://arxiv.org/abs/2602.01305" target="_blank" class="btn pub-btn">arXiv:2602.01305 <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+            <div class="glass-card full-width flex-pub">
+                <div class="pub-info">
+                    <h3>ReDiStory: Region-Disentangled Diffusion for Consistent Visual Story Generation</h3>
+                    <p class="highlight">A. Sarkar, Z. Yu, C. Chen, W. Tang, K. Cui, M.Y.I. Idris</p>
+                </div>
+                <a href="https://arxiv.org/abs/2602.01303" target="_blank" class="btn pub-btn">arXiv:2602.01303 <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+            <div class="glass-card full-width flex-pub">
+                <div class="pub-info">
+                    <h3>DeCorStory: Gram-Schmidt Prompt Embedding Decorrelation for Consistent Storytelling</h3>
+                    <p class="highlight">A. Sarkar, Z. Yu, M.Y.I. Idris</p>
+                </div>
+                <a href="https://arxiv.org/abs/2602.01306" target="_blank" class="btn pub-btn">arXiv:2602.01306 <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+        </div>
+    </section>
+
+ <section class="skills" id="skills">
+        <h2>Technical Arsenal</h2>
+        <div class="card-list">
+            
+            <div class="glass-card arsenal-card full-width">
+                <div class="arsenal-header">
+                    <i class="fa-solid fa-code"></i>
+                    <h3>Programming</h3>
+                </div>
+                <div class="skill-badges">
+                    <span class="skill-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python"> Python</span>
+                    <span class="skill-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C"> C</span>
+                    <span class="skill-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++"> C++</span>
+                    <span class="skill-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java"> Java</span>
+                    <span class="skill-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript"> JavaScript</span>
+                    <span class="skill-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL"> MySQL</span>
+                    <span class="skill-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL"> PostgreSQL</span>
+                    <span class="skill-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML"> HTML</span>
+                    <span class="skill-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS"> CSS</span>
+                </div>
+            </div>
+
+            <div class="glass-card arsenal-card full-width">
+                <div class="arsenal-header">
+                    <i class="fa-solid fa-brain"></i>
+                    <h3>AI / ML</h3>
+                </div>
+                <div class="skill-badges">
+                    <span class="skill-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt="PyTorch"> PyTorch</span>
+                    <span class="skill-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow"> TensorFlow (basic)</span>
+                    <span class="skill-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/keras/keras-original.svg" alt="Keras"> Keras</span>
+                    <span class="skill-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" alt="OpenCV"> OpenCV</span>
+                    
+                    <span class="skill-badge"><i class="fa-solid fa-eye" style="color: #00f3ff;"></i> Computer Vision</span>
+                    <span class="skill-badge"><i class="fa-solid fa-network-wired" style="color: #9d4edd;"></i> Diffusion Models</span>
+                    <span class="skill-badge"><i class="fa-solid fa-wand-magic-sparkles" style="color: #ffbd2e;"></i> Generative AI</span>
+                    <span class="skill-badge"><i class="fa-solid fa-right-left" style="color: #27c93f;"></i> Transfer Learning</span>
+                    <span class="skill-badge"><i class="fa-solid fa-layer-group" style="color: #ff5f56;"></i> Multimodal Learning</span>
+                    <span class="skill-badge"><i class="fa-solid fa-photo-film" style="color: #a5d6ff;"></i> Vision-Language Models</span>
+                    <span class="skill-badge"><i class="fa-solid fa-magnifying-glass-chart" style="color: #b74b4b;"></i> XAI</span>
+                    <span class="skill-badge"><i class="fa-solid fa-chart-line" style="color: #7ee787;"></i> Model Evaluation</span>
+                    <span class="skill-badge"><i class="fa-solid fa-chart-pie" style="color: #f778ba;"></i> EDA</span>
+                </div>
+            </div>
+
+            <div class="glass-card arsenal-card">
+                <div class="arsenal-header">
+                    <i class="fa-solid fa-wrench"></i>
+                    <h3>Tools</h3>
+                </div>
+                <div class="skill-badges">
+                    <span class="skill-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git"> Git</span>
+                    <span class="skill-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" class="icon-invert"> GitHub</span>
+                    <span class="skill-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux"> Linux</span>
+                    <span class="skill-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/latex/latex-original.svg" alt="LaTeX" class="icon-invert"> LaTeX</span>
+                    <span class="skill-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code"> VS Code</span>
+                    <span class="skill-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" alt="Jupyter"> Jupyter</span>
+                    <span class="skill-badge"><img src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Google_Colaboratory_SVG_Logo.svg" alt="Google Colab"> Google Colab</span>
+                    <span class="skill-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kaggle/kaggle-original.svg" alt="Kaggle"> Kaggle</span>
+                </div>
+            </div>
+
+            <div class="glass-card arsenal-card">
+                <div class="arsenal-header">
+                    <i class="fa-solid fa-language"></i>
+                    <h3>Languages</h3>
+                </div>
+                <div class="skill-badges">
+                    <span class="skill-badge"><i class="fa-solid fa-earth-americas" style="color: #a5d6ff;"></i> English</span>
+                    <span class="skill-badge"><i class="fa-solid fa-comment-dots" style="color: #ffbd2e;"></i> Hindi</span>
+                    <span class="skill-badge"><i class="fa-solid fa-comment-dots" style="color: #27c93f;"></i> Bengali</span>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+
+    <section class="awards" id="awards">
+        <h2>Awards, Leadership & Certifications</h2>
+        <div class="card-list">
+            <div class="glass-card full-width">
+                <h3 style="color: #b74b4b; margin-bottom: 15px; border-bottom: 1px solid rgba(183,75,75,0.3); padding-bottom: 10px;">
+                    <i class="fa-solid fa-trophy"></i> Honors & Conferences
+                </h3>
+                <ul class="details award-list">
+                    <li><strong>1st Runner-Up</strong> — Create4Cause Hackathon 2025</li>
+                    <li><strong>Aspire Leaders Program</strong> — Selected among 6,175 from 36,050+ applicants worldwide</li>
+                    <li><strong>Intl. Conference on IPR in AI</strong> — Paper Presentation</li>
+                    <li><strong>UAS Technology Bootcamp</strong> — NIT Durgapur</li>
+                </ul>
+            </div>
+            
+            <div class="glass-card">
+                <h3 style="color: #b74b4b; margin-bottom: 15px; border-bottom: 1px solid rgba(183,75,75,0.3); padding-bottom: 10px;">
+                    <i class="fa-solid fa-users"></i> Leadership & Volunteering
+                </h3>
+                <ul class="details award-list">
+                    <li><strong>President</strong> — DevNest BIET (2025–Present)</li>
+                    <li><strong>Member</strong> — BIS Club BIET (2023–Present)</li>
+                    <li><strong>Community Animal Welfare</strong> — Volunteering (2019–Present)</li>
+                </ul>
+            </div>
+
+            <div class="glass-card">
+                <h3 style="color: #b74b4b; margin-bottom: 15px; border-bottom: 1px solid rgba(183,75,75,0.3); padding-bottom: 10px;">
+                    <i class="fa-solid fa-certificate"></i> Key Certifications
+                </h3>
+                <ul class="details award-list">
+                    <li>Cybersecurity Essentials <em>(Cisco)</em></li>
+                    <li>Data Analytics <em>(Jobaaj)</em></li>
+                    <li>AI Course <em>(GUVI/Skill India)</em></li>
+                    <li>Intro to GANs <em>(LinkedIn)</em></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Initiate Connection</h2>
+        <div class="contact-wrapper">
+            <div class="contact-info-panel">
+                <h3>Let's Collaborate</h3>
+                <p>I am actively seeking opportunities in AI/ML, research, and generative AI roles. Whether it's a research collaboration or an industry role, my inbox is always open.</p>
+                
+                <div class="contact-methods">
+                    <div class="method">
+                        <i class="fa-solid fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <a href="mailto:ayushmansarkar123@gmail.com">ayushmansarkar123@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="method">
+                        <i class="fa-solid fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+91-8509697919</p>
+                        </div>
+                    </div>
+                    <div class="method">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Suri, West Bengal, India</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p style="text-align: center; padding: 2rem; color: #888;">&lt;/&gt; Engineered by Ayushman Sarkar</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

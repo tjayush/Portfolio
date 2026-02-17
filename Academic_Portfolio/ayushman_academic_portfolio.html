@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayushman Sarkar | AI & Machine Learning Researcher</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:ital,wght@0,300;0,400;0,700;1,300;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+        /* --- HIGH-END TEXT-HEAVY ACADEMIC CSS --- */
+        :root {
+            --text-main: #2b2b2b;
+            --text-heading: #111827;
+            --text-muted: #555555;
+            --accent-blue: #0044cc;
+            --accent-hover: #002266;
+            --border-color: #d1d5db;
+            --bg-body: #fcfcfc;
+            --bg-panel: #ffffff;
+        }
+
+        body {
+            font-family: 'Merriweather', serif;
+            color: var(--text-main);
+            background-color: var(--bg-body);
+            line-height: 1.85;
+            margin: 0;
+            padding: 0;
+            font-size: 15px;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        #wrapper {
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 40px;
+            background-color: var(--bg-panel);
+            box-shadow: 0 0 15px rgba(0,0,0,0.03);
+            border-top: 6px solid var(--text-heading);
+        }
+
+        a {
+            color: var(--accent-blue);
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        a:hover {
+            color: var(--accent-hover);
+            text-decoration: underline;
+        }
+
+        p {
+            text-align: justify;
+            margin-bottom: 20px;
+        }
+
+        /* --- NAVIGATION --- */
+        nav {
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 20px;
+            margin-bottom: 40px;
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.85rem;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            font-weight: 600;
+        }
+
+        nav a:hover {
+            color: var(--accent-blue);
+            text-decoration: none;
+        }
+
+        /* --- HEADER & PROFILE --- */
+        .header-block {
+            display: flex;
+            gap: 40px;
+            align-items: flex-start;
+            margin-bottom: 50px;
+        }
+
+        .profile-img {
+            width: 190px;
+            height: 220px;
+            border-radius: 4px;
+            object-fit: cover;
+            border: 1px solid var(--border-color);
+            padding: 4px;
+            background: #fff;
+        }
+
+        .header-info h1 {
+            font-family: 'Inter', sans-serif;
+            font-size: 2.8rem;
+            color: var(--text-heading);
+            margin: 0 0 10px 0;
+            letter-spacing: -0.5px;
+            font-weight: 700;
+        }
+
+        .header-info p {
+            margin: 2px 0;
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            color: var(--text-muted);
+            text-align: left;
+        }
+
+        .contact-links {
+            margin-top: 20px;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.9rem;
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .contact-links a {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-weight: 500;
+            color: var(--accent-blue);
+            border: 1px solid #e5e7eb;
+            padding: 6px 12px;
+            border-radius: 4px;
+            background: #f9fafb;
+            transition: all 0.2s;
+        }
+
+        .contact-links a:hover {
+            background: #f3f4f6;
+            border-color: #d1d5db;
+            text-decoration: none;
+        }
+
+        /* --- SECTIONS --- */
+        h2 {
+            font-family: 'Inter', sans-serif;
+            font-size: 1.5rem;
+            color: var(--text-heading);
+            border-bottom: 2px solid var(--text-heading);
+            padding-bottom: 10px;
+            margin-top: 60px;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        h3 {
+            font-family: 'Inter', sans-serif;
+            font-size: 1.2rem;
+            color: var(--text-heading);
+            margin: 0 0 8px 0;
+            font-weight: 600;
+        }
+
+        ul {
+            padding-left: 20px;
+            margin-bottom: 25px;
+        }
+
+        li {
+            margin-bottom: 10px;
+            text-align: justify;
+        }
+
+        /* --- TEXT-HEAVY COMPONENT STYLING --- */
+        .abstract-box {
+            background-color: #f9fafb;
+            border-left: 4px solid var(--accent-blue);
+            padding: 20px 25px;
+            margin-bottom: 40px;
+            font-size: 0.95rem;
+            color: #374151;
+            font-style: italic;
+        }
+
+        .abstract-box p {
+            margin: 0;
+        }
+
+        .entry {
+            margin-bottom: 45px;
+        }
+
+        .entry-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 5px;
+        }
+
+        .entry-date {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            font-weight: 500;
+            white-space: nowrap;
+        }
+
+        .entry-subtitle {
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            font-weight: 500;
+            color: var(--text-heading);
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .entry-meta {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-bottom: 15px;
+            display: block;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* --- PUBLICATIONS --- */
+        .pub-list {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        .pub-list li {
+            margin-bottom: 30px;
+            padding-left: 0;
+        }
+
+        .pub-title {
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            color: var(--text-heading);
+            font-size: 1.1rem;
+            margin-bottom: 4px;
+        }
+
+        .pub-authors {
+            color: var(--text-main);
+            margin-bottom: 4px;
+        }
+
+        .my-name {
+            font-weight: 700;
+            color: #000;
+            text-decoration: underline;
+        }
+
+        .pub-venue {
+            font-style: italic;
+            color: var(--text-muted);
+            margin-bottom: 8px;
+        }
+        
+        .pub-abstract {
+            font-size: 0.9rem;
+            color: #4b5563;
+            margin-bottom: 10px;
+            padding-left: 15px;
+            border-left: 2px solid #e5e7eb;
+        }
+
+        /* --- SKILLS GRID --- */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 220px 1fr;
+            gap: 15px 25px;
+            margin-bottom: 30px;
+        }
+
+        .skill-category {
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            color: var(--text-heading);
+            text-align: right;
+            padding-right: 15px;
+            border-right: 1px solid var(--border-color);
+        }
+
+        .skill-items {
+            color: var(--text-main);
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            margin-top: 70px;
+            border-top: 1px solid var(--border-color);
+            padding-top: 30px;
+            text-align: center;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        /* --- RESPONSIVE ADJUSTMENTS --- */
+        @media (max-width: 768px) {
+            #wrapper { margin: 20px auto; padding: 25px; }
+            .header-block { flex-direction: column; align-items: center; text-align: center; }
+            .header-info p { text-align: center; }
+            .contact-links { justify-content: center; }
+            .entry-header { flex-direction: column; }
+            .entry-date { margin-bottom: 10px; }
+            .skills-grid { grid-template-columns: 1fr; gap: 5px; }
+            .skill-category { text-align: left; border-right: none; margin-top: 20px; color: var(--accent-blue); border-bottom: 1px solid #eee; padding-bottom: 5px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div id="wrapper">
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#research-overview">Overview</a>
+            <a href="#publications">Publications</a>
+            <a href="#projects">Research Projects</a>
+            <a href="#experience">Experience</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Arsenal</a>
+        </nav>
+
+        <div class="header-block" id="home">
+            <img src="image.png" alt="Ayushman Sarkar" class="profile-img">
+            <div class="header-info">
+                <h1>Ayushman Sarkar</h1>
+                <p><strong>B.Tech in Computer Science Engineering (2023–2027)</strong></p>
+                <p>Birbhum Institute of Engineering and Technology</p>
+                <p>Suri, West Bengal, India</p>
+                <p>Email: <a href="mailto:ayushmansarkar123@gmail.com">ayushmansarkar123@gmail.com</a> | Phone: +91-8509697919</p>
+                
+                <div class="contact-links">
+                    <a href="Ayushman_Resume__.pdf" target="_blank"><i class="fa-solid fa-file-pdf"></i> Curriculum Vitae</a>
+                    <a href="https://scholar.google.com/citations?user=JM8HxSAAAAAJ&hl=en" target="_blank"><i class="fa-solid fa-graduation-cap"></i> Google Scholar</a>
+                    <a href="https://github.com/tjayush" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+                    <a href="https://www.linkedin.com/in/ayushman-sarkar" target="_blank"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+                </div>
+            </div>
+        </div>
+
+        <h2 id="research-overview">Research Overview</h2>
+        <div class="abstract-box">
+            <p>
+                "My primary research investigates the intersection of computer vision and generative artificial intelligence, with a concentrated focus on representation learning and diffusion-based visual storytelling. I am driven by the fundamental challenge of building multimodal systems that can reason, generalize, and maintain structural consistency across generated sequences. Through experimental validation and architectural design, I aim to translate abstract theoretical models into scalable, real-world implementations."
+            </p>
+        </div>
+        <p>
+            As a third-year undergraduate researcher at the Birbhum Institute of Engineering and Technology, my academic trajectory has been deeply shaped by hands-on experimentation. My recent work has centered heavily on overcoming the limitations of standard diffusion models—specifically addressing the lack of character, region, and environmental consistency during multi-image generation tasks. By exploring region-disentangled mechanisms and prompt embedding decorrelations, my co-authored preprints attempt to enforce strict state controls in generative frameworks.
+        </p>
+        <p>
+            Beyond generative AI, I maintain a strong interest in applied machine learning for sustainability and healthcare. My technical foundation spans end-to-end deep learning workflows, encompassing rigorous Exploratory Data Analysis (EDA), the implementation of complex neural architectures (such as ResNet and custom diffusion frameworks) in PyTorch, and comprehensive model evaluation methodologies. I am actively seeking research collaborations, internships, and academic roles that push the boundaries of multimodal learning and visual reasoning.
+        </p>
+
+        <h2 id="publications">Publications & Preprints</h2>
+        <p><em>* Indicates equal contribution or primary authorship.</em></p>
+        <ul class="pub-list">
+            <li>
+                <div class="pub-title">Reasoning in Computer Vision: Taxonomy, Models, Tasks, and Methodologies</div>
+                <div class="pub-authors"><span class="my-name">A. Sarkar</span>, M.Y.I. Idris, Z. Yu</div>
+                <div class="pub-venue">Under review at Springer Nature Artificial Intelligence Review. (2025)</div>
+                <div class="pub-abstract">
+                    <strong>Abstract:</strong> This paper provides a comprehensive taxonomic review of current visual reasoning methodologies. We systematically analyze the architectural evolutions that bridge the gap between traditional feature extraction in computer vision and higher-order cognitive reasoning, evaluating the efficacy of emerging vision-language models across diverse benchmark tasks.
+                </div>
+                <a href="https://arxiv.org/abs/2508.10523" target="_blank">[ View on arXiv:2508.10523 ]</a>
+            </li>
+
+            <li>
+                <div class="pub-title">StoryState: Agent-Based State Control for Consistent and Editable Storybooks</div>
+                <div class="pub-authors"><span class="my-name">A. Sarkar</span>, Z. Yu, W. Tang, C. Chen, K. Cui, M.Y.I. Idris</div>
+                <div class="pub-venue">Preprint. (2026)</div>
+                <div class="pub-abstract">
+                    <strong>Abstract:</strong> Addressing the temporal inconsistency in generative storytelling, we propose StoryState, a novel agent-based state control mechanism. By strictly defining and managing the latent states of characters and environments across sequential diffusion steps, the framework allows for highly consistent and post-generation editable visual narratives.
+                </div>
+                <a href="https://arxiv.org/abs/2602.01305" target="_blank">[ View on arXiv:2602.01305 ]</a>
+            </li>
+
+            <li>
+                <div class="pub-title">ReDiStory: Region-Disentangled Diffusion for Consistent Visual Story Generation</div>
+                <div class="pub-authors"><span class="my-name">A. Sarkar</span>, Z. Yu, C. Chen, W. Tang, K. Cui, M.Y.I. Idris</div>
+                <div class="pub-venue">Preprint. (2026)</div>
+                <div class="pub-abstract">
+                    <strong>Abstract:</strong> We introduce ReDiStory, a framework that disentangles spatial regions within the diffusion latent space. By isolating character attributes from background features during the generation process, the model significantly reduces cross-contamination of visual concepts, leading to superior narrative cohesion.
+                </div>
+                <a href="https://arxiv.org/abs/2602.01303" target="_blank">[ View on arXiv:2602.01303 ]</a>
+            </li>
+
+            <li>
+                <div class="pub-title">DeCorStory: Gram-Schmidt Prompt Embedding Decorrelation for Consistent Storytelling</div>
+                <div class="pub-authors"><span class="my-name">A. Sarkar</span>, Z. Yu, M.Y.I. Idris</div>
+                <div class="pub-venue">Preprint. (2026)</div>
+                <div class="pub-abstract">
+                    <strong>Abstract:</strong> Prompt entanglement frequently degrades the output of text-to-image models in complex scenes. DeCorStory applies Gram-Schmidt orthogonalization to decorrelate text embeddings prior to the cross-attention layers, ensuring that distinct narrative subjects are rendered with high fidelity and independence.
+                </div>
+                <a href="https://arxiv.org/abs/2602.01306" target="_blank">[ View on arXiv:2602.01306 ]</a>
+            </li>
+        </ul>
+
+        <h2 id="projects">Selected Technical Projects</h2>
+        
+        <div class="entry">
+            <div class="entry-header">
+                <h3>RealWaste Classification Architecture</h3>
+                <span class="entry-date"><a href="https://github.com/tjayush" target="_blank">[ Repository ]</a></span>
+            </div>
+            <span class="entry-meta">PyTorch • Deep Learning • Transfer Learning</span>
+            <p>
+                Engineered to address the scalability of sustainable waste sorting, this project involved the design of a multi-class image classification framework capable of categorizing urban waste into nine distinct classes. The pipeline incorporated rigorous data preprocessing, including programmatic image augmentation and tensor normalization, to combat dataset imbalances. By leveraging Transfer Learning via a ResNet18 backbone, the architecture achieved highly competitive precision and recall metrics.
+            </p>
+        </div>
+
+        <div class="entry">
+            <div class="entry-header">
+                <h3>MindSpace: AI-Assisted Mental Health Monitoring</h3>
+                <span class="entry-date"><a href="https://github.com/tjayush" target="_blank">[ Repository ]</a></span>
+            </div>
+            <span class="entry-meta">Rule-Based AI • NLP • Assessment Logic</span>
+            <p>
+                Developed a comprehensive diagnostic framework utilizing digitized PHQ-9 and GAD-7 clinical assessment logic to monitor emotional distress. The system integrates rule-based artificial intelligence to process user inputs, subsequently powering a chatbot-assisted recommendation engine that guides users toward appropriate psychological support and resources.
+            </p>
+        </div>
+
+        <div class="entry">
+            <div class="entry-header">
+                <h3>CleanMyArea Platform</h3>
+                <span class="entry-date"><a href="https://github.com/tjayush" target="_blank">[ Repository ]</a></span>
+            </div>
+            <span class="entry-meta">Computer Vision • Web Integration</span>
+            <p>
+                Constructed a full-stack, AI-powered civic platform designed to recognize and catalog localized waste issues. The system features an integrated feedback loop and complaint registry, specifically engineered to act as a digital bridge between citizens, municipal bodies, and partnered non-governmental organizations (NGOs) for rapid environmental response.
+            </p>
+        </div>
+
+        <h2 id="experience">Academic & Industry Experience</h2>
+        
+        <div class="entry">
+            <div class="entry-header">
+                <h3>LearnFlu</h3>
+                <span class="entry-date">March 2025 – June 2025</span>
+            </div>
+            <span class="entry-subtitle">Machine Learning & Artificial Intelligence Intern</span>
+            <p>
+                During this intensive internship, I was responsible for the end-to-end development of deep learning models aimed at real-world sustainability applications. My core contributions included:
+            </p>
+            <ul>
+                <li>Executing comprehensive Exploratory Data Analysis (EDA) to map dataset structures and visually diagnose intra-class variations and imbalances.</li>
+                <li>Architecting a robust PyTorch-based training pipeline featuring programmatic image resizing, normalization, and stochastic augmentation to improve model generalization.</li>
+                <li>Applying feature extraction techniques using a pre-trained ResNet18 model, ultimately achieving a testing Accuracy of 74.27%, Precision of 74.73%, and an F1-Score of 73.78%.</li>
+                <li>Conducting granular confusion matrix analyses to identify peak algorithmic performance (e.g., Food Organics at 93.65% accuracy) and strategizing hyperparameter tuning to mitigate weaknesses in miscellaneous class detection.</li>
+            </ul>
+        </div>
+
+        <h2 id="education">Education</h2>
+        
+        <div class="entry">
+            <div class="entry-header">
+                <h3>Birbhum Institute of Engineering and Technology</h3>
+                <span class="entry-date">2023 – 2027 (Expected)</span>
+            </div>
+            <span class="entry-subtitle">Bachelor of Technology (B.Tech) in Computer Science Engineering</span>
+            <p>
+                <strong>Relevant Coursework:</strong> Data Structures and Algorithms, Design and Analysis of Algorithms, Artificial Intelligence, Database Management Systems, Object-Oriented Programming. <br>
+                <strong>Leadership:</strong> Serving as the President of DevNest BIET (2025–Present) and Active Member of the BIS Club (2023–Present).
+            </p>
+        </div>
+        
+        <div class="entry">
+            <div class="entry-header">
+                <h3>Birbhum Zilla School</h3>
+                <span class="entry-date">January 2011 – June 2023</span>
+            </div>
+            <span class="entry-subtitle">Higher Secondary Education — Science</span>
+            <p>Graduated with Grade 'A' distinction, establishing a rigorous foundation in advanced mathematics and physics.</p>
+        </div>
+
+        <h2 id="skills">Technical Arsenal</h2>
+        
+        <div class="skills-grid">
+            <div class="skill-category">Programming</div>
+            <div class="skill-items">Python, C/C++, Java, JavaScript, SQL, HTML, CSS</div>
+            
+            <div class="skill-category">AI & Machine Learning</div>
+            <div class="skill-items">PyTorch, TensorFlow, Computer Vision, Diffusion Models, Generative AI, Transfer Learning, Multimodal Learning, Vision-Language Models (VLM), Explainable AI (XAI), Exploratory Data Analysis (EDA)</div>
+            
+            <div class="skill-category">Tools & Environments</div>
+            <div class="skill-items">Git, Linux, LaTeX, VS Code, Jupyter Notebooks, Google Colab, Kaggle</div>
+            
+            <div class="skill-category">Languages</div>
+            <div class="skill-items">English (Fluent), Hindi (Native), Bengali (Native)</div>
+        </div>
+
+        <h2 id="awards">Awards, Honors & Service</h2>
+        
+        <div class="entry">
+            <h3>Honors & Academic Conferences</h3>
+            <ul>
+                <li><strong>1st Runner-Up</strong> — Create4Cause Hackathon (2025). Recognized for rapid prototyping and rigorous experimental validation under strict time constraints.</li>
+                <li><strong>Aspire Leaders Program Scholar</strong> — Selected from a highly competitive global pool of 36,050+ applicants (top ~17%).</li>
+                <li><strong>Paper Presentation</strong> — International Conference on Intellectual Property Rights in AI.</li>
+                <li><strong>Participant</strong> — UAS Technology Bootcamp hosted at NIT Durgapur.</li>
+            </ul>
+        </div>
+
+        <div class="entry">
+            <h3>Key Certifications</h3>
+            <ul>
+                <li><strong>Cybersecurity Essentials</strong> — Issued by Cisco Networking Academy.</li>
+                <li><strong>Data Analytics</strong> — Issued by Jobaaj Learnings.</li>
+                <li><strong>Artificial Intelligence</strong> — Issued by GUVI / Skill India NSDC.</li>
+                <li><strong>Introduction to GANs</strong> — Issued by LinkedIn Learning.</li>
+            </ul>
+        </div>
+
+        <div class="entry">
+            <h3>Community Service</h3>
+            <ul>
+                <li><strong>Animal Welfare Volunteer</strong> (2019–Present) — Dedicated to local community initiatives supporting stray animal rehabilitation and welfare.</li>
+            </ul>
+        </div>
+
+        <footer>
+            <p>Curriculum Vitae / Academic Portfolio of Ayushman Sarkar. <br> Document generated: February 2026.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>

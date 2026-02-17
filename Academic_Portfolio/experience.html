@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayushman Sarkar | Experience</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    
+    <style>
+        /* --- GLOBAL RESET & BASE STYLES --- */
+        :root {
+            --text-main: #333333;
+            --text-heading: #111827;
+            --text-muted: #6b7280;
+            --accent-blue: #0056b3;
+            --border-color: #e5e7eb;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            text-decoration: none;
+            border: none;
+            outline: none;
+            scroll-behavior: smooth;
+        }
+
+        html { font-size: 62.5%; }
+
+        body {
+            width: 100%;
+            overflow-x: hidden;
+            background-color: #ffffff;
+            color: var(--text-main);
+            font-family: 'Inter', sans-serif; 
+            line-height: 1.8;
+        }
+
+        #wrapper {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        /* --- HEADER & NAVIGATION --- */
+        nav { 
+            display: flex; 
+            justify-content: center; 
+            gap: 25px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid var(--border-color);
+            margin-bottom: 50px;
+            flex-wrap: wrap;
+        }
+
+        nav a { 
+            font-size: 1.4rem; 
+            color: var(--text-muted); 
+            font-weight: 600; 
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: 0.3s ease; 
+        }
+
+        nav a:hover, nav a.active { 
+            color: var(--accent-blue); 
+        }
+
+        /* --- PROFILE HEADER BLOCK --- */
+        .header-block {
+            display: flex;
+            align-items: flex-start;
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+
+        .profile-img {
+            width: 180px; 
+            height: 190px;
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid var(--border-color);
+            padding: 4px;
+            flex-shrink: 0;
+        }
+        .profile-img img { width: 100%; height: 100%; object-fit: cover; border-radius: 4px;}
+
+        .header-info h1 { 
+            font-family: 'Playfair Display', serif;
+            font-size: 4rem; 
+            font-weight: 700; 
+            color: var(--text-heading);
+            margin-bottom: 5px;
+            line-height: 1.1;
+        }
+        
+        .header-info p { 
+            font-size: 1.5rem; 
+            color: var(--text-main); 
+            margin-bottom: 5px;
+        }
+
+        .contact-links {
+            margin-top: 15px;
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .contact-links a {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 1.3rem;
+            font-weight: 500;
+            color: var(--accent-blue);
+            background: #f9fafb;
+            border: 1px solid var(--border-color);
+            padding: 6px 12px;
+            border-radius: 4px;
+            transition: 0.2s;
+        }
+
+        .contact-links a:hover {
+            background: #f3f4f6;
+            text-decoration: none;
+        }
+
+        /* --- SECTIONS GLOBAL --- */
+        h2 { 
+            font-family: 'Playfair Display', serif;
+            font-size: 2.8rem; 
+            margin-top: 60px;
+            margin-bottom: 25px; 
+            color: var(--text-heading);
+            border-bottom: 2px solid var(--text-heading);
+            padding-bottom: 5px;
+        }
+
+        p {
+            font-size: 1.5rem;
+            text-align: justify;
+            margin-bottom: 20px;
+            color: #374151;
+        }
+
+        ul { padding-left: 20px; margin-bottom: 20px;}
+        li { font-size: 1.5rem; margin-bottom: 8px; text-align: justify; color: #374151;}
+
+        /* --- EXPERIENCE ENTRIES --- */
+        .entry { margin-bottom: 45px; }
+        
+        .entry-header { 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: baseline; 
+            margin-bottom: 5px;
+        }
+
+        .entry-header h3 { 
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem; 
+            color: var(--text-heading);
+        }
+
+        .entry-date { 
+            font-family: 'Fira Code', monospace;
+            font-size: 1.3rem; 
+            color: var(--text-muted);
+        }
+
+        .entry-subtitle { 
+            font-family: 'Inter', sans-serif;
+            font-size: 1.4rem; 
+            font-weight: 600; 
+            color: var(--text-heading); 
+            display: block; 
+            margin-bottom: 15px;
+        }
+
+        /* --- FOOTER --- */
+        footer { 
+            margin-top: 60px; 
+            border-top: 1px solid var(--border-color); 
+            padding-top: 20px; 
+            text-align: center; 
+        }
+        
+        footer p {
+            font-size: 1.3rem; 
+            color: var(--text-muted); 
+            text-align: center;
+            margin: 0;
+        }
+
+        /* Responsive Adjustments */
+        @media (max-width: 768px) {
+            .header-block { flex-direction: column; align-items: center; text-align: center; }
+            .header-info p { text-align: center; }
+            .contact-links { justify-content: center; }
+            .entry-header { flex-direction: column; gap: 8px; margin-bottom: 12px; }
+        }
+    </style>
+</head>
+<body>
+    <div id="wrapper">
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="research.html">Research</a>
+            <a href="publications.html">Publications</a>
+            <a href="projects.html">Projects</a>
+            <a href="experience.html" class="active">Experience</a>
+            <a href="awards.html">Awards & Honors</a>
+        </nav>
+
+    
+        <h2>Academic & Industry Experience</h2>
+        
+        <div class="entry">
+            <div class="entry-header">
+                <h3>LearnFlu</h3>
+                <span class="entry-date">March 2025 – June 2025</span>
+            </div>
+            <span class="entry-subtitle">Machine Learning & Artificial Intelligence Intern</span>
+            <p>During this intensive internship, I was responsible for the end-to-end development of deep learning models aimed at real-world sustainability applications. My core contributions included:</p>
+            <ul>
+                <li>Executing comprehensive Exploratory Data Analysis (EDA) to map dataset structures and visually diagnose intra-class variations and imbalances.</li>
+                <li>Architecting a robust PyTorch-based training pipeline featuring programmatic image resizing, normalization, and stochastic augmentation to improve model generalization.</li>
+                <li>Applying feature extraction techniques using a pre-trained ResNet18 model, ultimately achieving a testing Accuracy of 74.27%, Precision of 74.73%, and an F1-Score of 73.78%.</li>
+                <li>Conducting granular confusion matrix analyses to identify peak algorithmic performance (e.g., Food Organics at 93.65% accuracy) and strategizing hyperparameter tuning to mitigate weaknesses in miscellaneous class detection.</li>
+            </ul>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 Ayushman Sarkar. All rights reserved.</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
